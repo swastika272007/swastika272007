@@ -1,1 +1,16 @@
 
+{
+  "name": "swastika272007-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generates the animated pixel profile README assets for swastika272007",
+  "scripts": {
+    "generate": "node scripts/generate.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}
