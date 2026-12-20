@@ -1,0 +1,41 @@
+{
+  "user": "swastika272007",
+  "profile": {
+    "login": "swastika272007",
+    "name": "Swastika Das",
+    "bio": "Aspiring Web Developer | BCA Student | Learning HTML, CSS, JavaScript & C",
+    "location": "Shyampur, Bidurpur, Purba Medinipur, Egra",
+    "createdAt": "2026-11-25T15:01:12Z"
+  },
+  "stats": {
+    "commits": 24,
+    "pullRequests": 0,
+    "issues": 0,
+    "reviews": 0,
+    "stars": 0,
+    "followers": 1,
+    "following": 1,
+    "repositories": 0
+  },
+  "streaks": {
+    "current": {
+      "length": 1,
+      "start": "2026-12-20",
+      "end": "2026-12-20"
+    },
+    "longest": {
+      "length": 1,
+      "start": "2026-11-25",
+      "end": "2026-11-25"
+    },
+    "totalContributions": 26,
+    "activeDays": 2,
+    "firstDate": "2026-11-25"
+  },
+  "languages": [],
+  "repositories": [],
+  "notes": {
+    "privateContributionsNotShown": 0,
+    "scope": "Public data, forks and the profile README repository excluded."
+  }
+}
