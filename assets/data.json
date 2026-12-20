@@ -8,14 +8,14 @@
     "createdAt": "2026-11-25T15:01:12Z"
   },
   "stats": {
-    "commits": 38,
+    "commits": 39,
     "pullRequests": 0,
     "issues": 0,
     "reviews": 0,
     "stars": 0,
     "followers": 1,
     "following": 1,
-    "repositories": 0
+    "repositories": 1
   },
   "streaks": {
     "current": {
@@ -28,12 +28,35 @@
       "start": "2026-11-25",
       "end": "2026-11-25"
     },
-    "totalContributions": 40,
+    "totalContributions": 42,
     "activeDays": 2,
     "firstDate": "2026-11-25"
   },
-  "languages": [],
-  "repositories": [],
+  "languages": [
+    {
+      "name": "JavaScript",
+      "bytes": 40794,
+      "percent": 94.5
+    },
+    {
+      "name": "CSS",
+      "bytes": 1312,
+      "percent": 3.04
+    },
+    {
+      "name": "HTML",
+      "bytes": 1063,
+      "percent": 2.46
+    }
+  ],
+  "repositories": [
+    {
+      "name": "Ascii-Potrait",
+      "stars": 0,
+      "updatedAt": "2026-12-20T12:36:43Z",
+      "primaryLanguage": "JavaScript"
+    }
+  ],
   "notes": {
     "privateContributionsNotShown": 0,
     "scope": "Public data, forks and the profile README repository excluded."
