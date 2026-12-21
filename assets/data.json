@@ -8,48 +8,54 @@
     "createdAt": "2026-11-25T15:01:12Z"
   },
   "stats": {
-    "commits": 39,
+    "commits": 40,
     "pullRequests": 0,
     "issues": 0,
     "reviews": 0,
     "stars": 0,
     "followers": 1,
     "following": 1,
-    "repositories": 1
+    "repositories": 2
   },
   "streaks": {
     "current": {
-      "length": 1,
+      "length": 2,
       "start": "2026-12-20",
-      "end": "2026-12-20"
+      "end": "2026-12-21"
     },
     "longest": {
-      "length": 1,
-      "start": "2026-11-25",
-      "end": "2026-11-25"
+      "length": 2,
+      "start": "2026-12-20",
+      "end": "2026-12-21"
     },
-    "totalContributions": 42,
-    "activeDays": 2,
+    "totalContributions": 44,
+    "activeDays": 3,
     "firstDate": "2026-11-25"
   },
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 40794,
-      "percent": 94.5
+      "percent": 56.21
+    },
+    {
+      "name": "HTML",
+      "bytes": 30464,
+      "percent": 41.98
     },
     {
       "name": "CSS",
       "bytes": 1312,
-      "percent": 3.04
-    },
-    {
-      "name": "HTML",
-      "bytes": 1063,
-      "percent": 2.46
+      "percent": 1.81
     }
   ],
   "repositories": [
+    {
+      "name": "Lily-Lover",
+      "stars": 0,
+      "updatedAt": "2026-12-21T05:55:34Z",
+      "primaryLanguage": "HTML"
+    },
     {
       "name": "Ascii-Potrait",
       "stars": 0,
